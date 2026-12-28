@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "zeltmod",
+  "version": "${version}",
+  "name": "Zeltmod",
+  "description": "Auktionen, Giveaways, Texturenpakete und Itemwerte.",
+  "license": "All-Rights-Reserved",
+  "icon": "assets/zeltmod/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["de.zeltmod.ZeltClient"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
